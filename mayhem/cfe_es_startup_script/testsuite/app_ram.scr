@@ -1,0 +1,2 @@
+CFE_APP, /ram/app.so, APP_Main, APP, 255, 8192, 0x0, 1;
+CFE_APP, app, APP_Main, APP2, 10, 0x4000, 0x0, 2;

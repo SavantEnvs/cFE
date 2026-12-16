@@ -1,0 +1,2 @@
+CFE_DRV, /cf/x.so, X_Init, X, 0, 0, 0x0, 0;
+CFE_APP, /cf/y.so;

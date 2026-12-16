@@ -1,0 +1,5 @@
+CFE_LIB, /cf/sample_lib.so, SAMPLE_LIB_Init, SAMPLE_LIB, 0, 0, 0x0, 0;
+CFE_APP, /cf/sample_app.so, SAMPLE_APP_Main, SAMPLE_APP, 50, 16384, 0x0, 0;
+CFE_APP, /cf/ci_lab.so, CI_LAB_AppMain, CI_LAB_APP, 60, 16384, 0x0, 0;
+!
+Comments after the ! are ignored.
