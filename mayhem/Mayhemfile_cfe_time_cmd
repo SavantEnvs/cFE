@@ -1,0 +1,9 @@
+project: savantenvs/cFE
+target: cfe_time_cmd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cfe_time_cmd/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/cfe_time_cmd
+    libfuzzer: true
+    timeout: 30
